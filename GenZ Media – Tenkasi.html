@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GenZ Media – Tenkasi</title>
+<meta name="description" content="Events, PR, photography, videography, editing, equipment and printing in Tenkasi. Book GenZ Media.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f5ff;--ink:#14123a;--card:#fff;--blue:#2f3bff;--pink:#ff5fa8;--yellow:#ffe14d;--mint:#7be0c3;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f0e2a;--ink:#f4f5ff;--card:#fff;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f0e2a;--ink:#f4f5ff;--card:#fff;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:500 1rem/1.4 "Bricolage Grotesque",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.serif{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400}
+section{position:relative;padding:12vh 5vw}
+/* cover */
+.cover{min-height:100svh;display:grid;align-content:center;overflow:hidden;padding-top:8vh}
+.mast{font-weight:800;font-size:clamp(6rem,30vw,26rem);line-height:.8;letter-spacing:-.06em;display:flex}
+.mast span{display:inline-block;animation:rise .9s cubic-bezier(.2,.9,.2,1) both}
+.mast span:nth-child(2){animation-delay:.1s;color:var(--blue)}.mast span:nth-child(3){animation-delay:.2s;color:var(--pink)}.mast span:nth-child(4){animation-delay:.3s}
+@keyframes rise{from{transform:translateY(110%) rotate(8deg);opacity:0}}
+.sub{display:flex;align-items:center;gap:2vw;margin-top:2vh;flex-wrap:wrap}
+.sub .serif{font-size:clamp(2.5rem,9vw,7rem);line-height:1;margin-left:2vw}
+.sticker{background:var(--yellow);color:#14123a;border-radius:50%;width:clamp(90px,14vw,170px);aspect-ratio:1;display:grid;place-items:center;font-weight:800;rotate:-12deg;text-align:center}
+.cover .pol{position:absolute;width:clamp(120px,20vw,260px)}
+.c1{right:6vw;top:10vh;rotate:7deg}.c2{right:20vw;bottom:8vh;rotate:-6deg}
+/* polaroid */
+.pol{background:var(--card);padding:10px 10px 0;border-radius:6px;box-shadow:0 18px 40px #14123a33;color:#14123a;flex:none;width:220px}
+.pol figcaption{padding:10px 2px 12px;font-weight:800}
+.ph{aspect-ratio:4/5;border-radius:3px;position:relative;overflow:hidden}
+.pol:nth-child(3n) .ph{aspect-ratio:1}
+.ph svg{position:absolute;inset:0;width:100%;height:100%}
+/* album */
+.album{padding-inline:0;background:var(--blue);color:#fff;overflow:hidden}
+.album h2{padding-inline:5vw;margin-bottom:6vh}
+h2{font-size:clamp(3rem,12vw,10rem);line-height:.85;letter-spacing:-.05em;font-weight:800}
+.row{overflow:hidden;padding:20px 0}
+.track{display:flex;gap:22px;width:max-content;animation:m 45s linear infinite}
+.rev{animation-direction:reverse;animation-duration:55s}
+.row:hover .track,.row:active .track,.row:focus-within .track{animation-play-state:paused}
+@keyframes m{to{transform:translateX(-50%)}}
+.row .pol:nth-child(odd){rotate:-3deg}.row .pol:nth-child(even){rotate:2.5deg;translate:0 16px}
+/* services */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:6vh}
+.tile{border:0;border-radius:22px;aspect-ratio:1;position:relative;overflow:hidden;cursor:pointer;color:#14123a;font:800 clamp(1.2rem,3vw,2.4rem)/1 inherit;font-family:inherit;text-align:left;padding:18px;display:flex;align-items:flex-end;transition:transform .3s}
+.tile:hover{transform:scale(.97) rotate(-1deg)}
+.tile svg{position:absolute;inset:0;width:100%;height:100%}
+.tile b{position:relative;letter-spacing:-.03em;background:#fff;padding:6px 14px;border-radius:99px;font-size:.7em}
+.tile.x{grid-column:span 4;aspect-ratio:4/1}
+#book h2:focus{outline:none}
+.row .pol{cursor:pointer}
+.tile.w{grid-column:span 2;aspect-ratio:2/1}
+/* reel */
+.reel{background:var(--pink);color:#14123a}
+.screen{aspect-ratio:16/9;border-radius:18px;background:linear-gradient(120deg,#14123a,#2f3bff 60%,#ffe14d);position:relative;display:grid;place-items:center;overflow:hidden;margin-top:6vh}
+.play{width:clamp(70px,12vw,140px);aspect-ratio:1;border-radius:50%;background:#fff;display:grid;place-items:center;animation:pulse 2s infinite}
+.play i{border-left:26px solid #14123a;border-block:16px solid transparent;margin-left:8px}
+@keyframes pulse{50%{transform:scale(1.12)}}
+.tl{margin-top:14px;background:#14123a;border-radius:14px;padding:12px;position:relative;display:grid;gap:8px;overflow:hidden}
+.tl div{height:26px;border-radius:6px;position:relative}
+.tl i{position:absolute;top:0;bottom:0;border-radius:6px}
+.head{position:absolute;top:0;bottom:0;width:3px;background:#fff;animation:scan 7s linear infinite}
+@keyframes scan{from{left:0}to{left:100%}}
+/* print */
+.print{display:grid;place-items:center;min-height:90vh;overflow:hidden}
+.inks{position:relative;width:min(80vw,560px);aspect-ratio:1}
+.inks i{position:absolute;width:62%;aspect-ratio:1;border-radius:50%;mix-blend-mode:multiply}
+.inks i:nth-child(1){background:#00c2ff;left:0;top:0}.inks i:nth-child(2){background:#ff3da0;right:0;top:0}.inks i:nth-child(3){background:#ffe14d;left:19%;bottom:0}
+.inks u{position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(2rem,8vw,5rem);font-weight:800;text-decoration:none;color:#14123a;mix-blend-mode:normal}
+.lb{position:fixed;inset:0;z-index:20;background:#14123acc;display:grid;place-items:center;padding:20px}.lb.hide{display:none}.lb .pol{width:min(80vw,360px);rotate:0deg}.lb .btn{margin-top:16px;display:block;text-align:center;background:var(--pink);color:#14123a}
+/* cta */
+.cta{background:var(--yellow);color:#14123a;text-align:center;min-height:70vh;display:grid;place-items:center;padding-bottom:18vh}
+.cta .big{font-size:clamp(4rem,22vw,18rem);font-weight:800;letter-spacing:-.06em;line-height:.85;display:block;transition:rotate .3s}
+.cta .big:hover{rotate:-3deg}
+.cta .serif{font-size:clamp(1.5rem,4vw,3rem)}
+.fab{position:fixed;left:0;right:0;bottom:0;padding:0 16px calc(16px + env(safe-area-inset-bottom,0px));display:flex;justify-content:center;pointer-events:none;z-index:5}
+.btn{pointer-events:auto;background:var(--ink);color:var(--bg);border:0;border-radius:99px;padding:16px 34px;font:800 1.1rem inherit;font-family:inherit;cursor:pointer;box-shadow:0 10px 30px #14123a55}
+/* book */
+#book{min-height:100svh;padding:6vh 5vw 18vh}
+#book h2{font-size:clamp(4rem,18vw,14rem)}
+.back{font-weight:800;display:inline-block;margin-bottom:4vh}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:5vh 0}
+.chip{border:3px solid var(--ink);background:none;color:var(--ink);border-radius:99px;padding:12px 22px;font:800 1.15rem inherit;font-family:inherit;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;max-width:900px}
+.f input{font:500 1.2rem inherit;font-family:inherit;padding:18px;border-radius:16px;border:3px solid var(--ink);background:var(--bg);color:var(--ink)}
+.go{margin-top:24px;background:var(--pink);color:#14123a;border:0;border-radius:99px;padding:20px 44px;font:800 1.4rem inherit;font-family:inherit;cursor:pointer}
+.err{color:var(--pink);margin-top:12px;min-height:1.4em;font-weight:800}
+.hide{display:none}
+@media (max-width:700px){.bento{grid-template-columns:repeat(2,1fr)}.tile.x{grid-column:span 2;aspect-ratio:2/1}.c2{display:none}.cover .c1{top:auto;bottom:6vh}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.row{overflow-x:auto}}
+</style>
+</head>
+<body>
+<main id="home">
+<section class="cover">
+  <h1 class="mast" aria-label="GenZ"><span>G</span><span>e</span><span>n</span><span>Z</span></h1>
+  <div class="sub"><span class="serif">media</span><span class="sticker">Tenkasi<br>live</span></div>
+  <div id="cv"></div>
+</section>
+
+<section class="album" aria-label="Album">
+  <h2 class="serif">the album</h2>
+  <div class="row"><div class="track" id="r1"></div></div>
+  <div class="row"><div class="track rev" id="r2"></div></div>
+</section>
+
+<section aria-label="Services">
+  <h2>Pick one.</h2>
+  <div class="bento" id="bento"></div>
+</section>
+
+<section class="reel" aria-label="Video and editing">
+  <h2>Roll.</h2>
+  <div class="screen" role="img" aria-label="Video reel"><div class="play"><i></i></div></div>
+  <div class="tl" aria-hidden="true">
+    <div><i style="left:2%;width:30%;background:#ffe14d"></i><i style="left:34%;width:22%;background:#7be0c3"></i><i style="left:58%;width:38%;background:#ff5fa8"></i></div>
+    <div><i style="left:8%;width:44%;background:#2f3bff"></i><i style="left:55%;width:26%;background:#ffe14d"></i></div>
+    <div><i style="left:0;width:70%;background:#7be0c3"></i><i style="left:72%;width:24%;background:#2f3bff"></i></div>
+    <span class="head"></span>
+  </div>
+</section>
+
+<section class="print" aria-label="Printing">
+  <div class="inks"><i></i><i></i><i></i><u>Print</u></div>
+</section>
+
+<section class="cta">
+  <div><a class="big" href="#book">Book us</a><p class="serif">Tenkasi, and wherever the story is.</p><p><a class="chip" id="wa" href="#" style="display:inline-block;margin-top:18px;color:#14123a;border-color:#14123a">WhatsApp</a></p></div>
+</section>
+<div class="fab"><a class="btn" href="#book">Book now</a></div>
+</main>
+
+<main id="book" class="hide">
+  <a class="back" href="#">Back</a>
+  <h2>Book.</h2>
+  <div class="chips" id="chips"></div>
+  <div class="f">
+    <input id="d" type="date" aria-label="Date">
+    <input id="v" placeholder="Where?" aria-label="Venue or place">
+    <input id="n" placeholder="Your name" aria-label="Your name" autocomplete="name">
+    <input id="p" type="tel" placeholder="Phone" aria-label="Phone" autocomplete="tel">
+  </div>
+  <button class="go" id="go">Send on WhatsApp</button>
+  <p class="err" id="err" role="alert"></p>
+</main>
+
+<div class="lb hide" id="lb" role="dialog" aria-modal="true" aria-label="Preview"><div id="lbc"></div></div>
+<script>
+var WA="910000000000"; /* replace with GenZ Media WhatsApp number, country code first */
+var S=[["Events","#ff5fa8","#ffe14d","sun"],["PR","#2f3bff","#7be0c3","stripes"],["Equipment","#ffe14d","#ff5fa8","grid"],["Editing","#7be0c3","#2f3bff","wave"],["Videography","#14123a","#ff5fa8","aperture"],["Photography","#ff5fa8","#2f3bff","aperture"],["Printing","#ffe14d","#7be0c3","stripes"]];
+var sel={};
+function art(k){
+  var f='fill="#fff" fill-opacity=".8"';
+  if(k=="sun")return '<circle cx="62" cy="40" r="26" '+f+'/><circle cx="62" cy="40" r="12" fill="#14123a" fill-opacity=".35"/>';
+  if(k=="wave")return '<path d="M0 66Q25 44 50 66T100 66V100H0Z" '+f+'/><circle cx="70" cy="26" r="12" '+f+'/>';
+  if(k=="stripes")return '<g '+f+'><rect x="-10" y="20" width="120" height="12" transform="rotate(-20 50 50)"/><rect x="-10" y="44" width="120" height="12" transform="rotate(-20 50 50)"/><rect x="-10" y="68" width="120" height="12" transform="rotate(-20 50 50)"/></g>';
+  if(k=="grid"){var s="";for(var i=0;i<9;i++)s+='<rect x="'+(14+(i%3)*26)+'" y="'+(14+Math.floor(i/3)*26)+'" width="20" height="20" rx="4" '+f+'/>';return s}
+  return '<polygon points="50,18 77,34 77,66 50,82 23,66 23,34" '+f+'/><circle cx="50" cy="50" r="13" fill="#14123a" fill-opacity=".45"/>';
+}
+function svg(k){return '<svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'+art(k)+'</svg>'}
+function pol(a,i){var b=S[(i+3)%S.length];return '<figure class="pol" data-s="'+a[0]+'"><div class="ph" style="background:linear-gradient(150deg,'+a[1]+','+a[2]+')">'+svg(a[3])+'</div><figcaption>'+a[0]+'</figcaption></figure>'}
+function row(off){var h="";for(var j=0;j<2;j++)for(var i=0;i<14;i++)h+=pol(S[(i+off)%S.length],i);return h}
+document.getElementById("r1").innerHTML=row(0);
+document.getElementById("r2").innerHTML=row(3);
+document.getElementById("cv").innerHTML=pol(S[4],0).replace('class="pol"','class="pol c1"')+pol(S[0],1).replace('class="pol"','class="pol c2"');
+var bh="";S.forEach(function(a,i){bh+='<button class="tile'+(i==0||i==5?" w":i==6?" x":"")+'" data-s="'+a[0]+'" style="background:linear-gradient(140deg,'+a[1]+','+a[2]+')">'+svg(a[3])+'<b>'+a[0]+'</b></button>'});
+document.getElementById("bento").innerHTML=bh;
+var ch="";S.forEach(function(a){ch+='<button class="chip" aria-pressed="false" data-s="'+a[0]+'">'+a[0]+'</button>'});
+document.getElementById("chips").innerHTML=ch;
+function paint(){document.querySelectorAll(".chip").forEach(function(c){c.setAttribute("aria-pressed",sel[c.dataset.s]?"true":"false")})}
+document.getElementById("bento").addEventListener("click",function(e){var t=e.target.closest(".tile");if(!t)return;sel[t.dataset.s]=1;location.hash="book"});
+document.getElementById("chips").addEventListener("click",function(e){var c=e.target.closest(".chip");if(!c)return;sel[c.dataset.s]=!sel[c.dataset.s];paint()});
+function route(){var b=location.hash=="#book";document.getElementById("book").classList.toggle("hide",!b);document.getElementById("home").classList.toggle("hide",b);paint();window.scrollTo({top:0,behavior:"instant"});if(b){var t=document.querySelector("#book h2");t.tabIndex=-1;t.focus({preventScroll:true})}}
+window.addEventListener("hashchange",route);route();
+document.getElementById("d").min=new Date().toISOString().slice(0,10);
+document.getElementById("wa").href="https://wa.me/"+WA;
+document.querySelectorAll(".track").forEach(function(t){[].forEach.call(t.children,function(p,i){if(i<14){p.tabIndex=0;p.setAttribute("role","button")}else p.setAttribute("aria-hidden","true")})});
+var lb=document.getElementById("lb");
+document.querySelector(".album").addEventListener("click",function(e){var p=e.target.closest(".pol");if(!p)return;var a=S.filter(function(x){return x[0]==p.dataset.s})[0];document.getElementById("lbc").innerHTML=pol(a,0)+'<a class="btn" id="lbb" href="#book">Book '+a[0]+'</a>';lb.dataset.s=a[0];lb.classList.remove("hide");document.getElementById("lbb").focus()});
+lb.addEventListener("click",function(e){if(e.target.id=="lbb")sel[lb.dataset.s]=1;if(e.target.closest(".pol"))return;lb.classList.add("hide")});
+document.addEventListener("keydown",function(e){if(e.key=="Escape")lb.classList.add("hide");if(e.key=="Enter"&&document.activeElement.classList.contains("pol"))document.activeElement.click()});
+document.getElementById("go").onclick=function(){
+  var v=function(i){return document.getElementById(i).value.trim()},
+  list=Object.keys(sel).filter(function(k){return sel[k]}),e=document.getElementById("err");
+  if(!list.length){e.textContent="Pick at least one service.";return}
+  e.style.color="";
+  if(!v("n")){e.textContent="Add your name.";return}
+  if(v("p").replace(/\D/g,"").length<10){e.textContent="Enter a 10-digit phone number.";return}
+  e.textContent="";
+  var m="Hi GenZ Media! I want to book: "+list.join(", ")+"\nDate: "+(v("d")||"flexible")+"\nPlace: "+(v("v")||"to discuss")+"\nName: "+v("n")+"\nPhone: "+v("p");
+  window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(m),"_blank");
+  e.style.color="var(--ink)";e.textContent="WhatsApp is opening. Press send there to finish.";
+};
+</script>
+</body>
+</html>
