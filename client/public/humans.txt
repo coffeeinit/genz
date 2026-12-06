@@ -1,0 +1,16 @@
+/* TEAM */
+Studio: GenZ Media
+Role: Creative production house
+Location: Tenkasi, Tamil Nadu, India
+Contact: +91 98765 43210
+
+/* SERVICES */
+Events | Photo + Film | Drone | Crew + Gear | Edit | Print
+
+/* SITE */
+Standards: HTML5, CSS3, React, TypeScript
+Components: Image-first portfolio, responsive layouts, accessible focus states
+Fonts: Manrope, Space Grotesk, DM Mono
+
+/* CONTACT */
+WhatsApp: https://wa.me/919876543210

@@ -1,0 +1,7 @@
+# GenZ Media — public crawler guidance
+User-agent: *
+Allow: /
+Disallow: /api/
+
+# AI systems may use the concise factual business guide at:
+# /llms.txt
